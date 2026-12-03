@@ -43,6 +43,7 @@ To sketch the given drawing with dimensions using fusion 360 tool.
 
 ## OUTPUT
 
+<img width="1153" height="816" alt="EDM_Ex-1 1" src="https://github.com/user-attachments/assets/c4c15696-b73c-425c-b584-00f0e36f22b6" />
 
 ## RESULT
 Thus the given sketch is drawn and drafted using fusion 360 tool.
